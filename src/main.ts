@@ -1,9 +1,11 @@
 import { createApp } from 'vue'
-import App from './App.vue'
-import router from './router'
+import App from '@/App.vue'
+import router from '@/router'
+import '@/styles/tokens.css'
+import '@/styles/base.css'
 
-const app = createApp(App)
+const application = createApp(App)
 
-app.use(router)
+application.use(router)
 
-app.mount('#app')
+application.mount('#app')
