@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import ExternalArrowIcon from '@/components/ExternalArrowIcon.vue'
 import type { ExperienceEntry } from '@/types/portfolio'
 
 defineProps<{
@@ -17,12 +16,7 @@ defineProps<{
 				:key="`${experienceItem.companyName}-${experienceItem.roleTitle}`"
 				class="experience-item"
 			>
-				<a
-					:href="experienceItem.companyAddress"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="experience-card"
-				>
+				<article class="experience-card">
 					<div class="experience-timeframe">{{ experienceItem.timeframe }}</div>
 
 					<div class="experience-body">
@@ -31,7 +25,6 @@ defineProps<{
 							<span class="company-separator" aria-hidden="true">·</span>
 							<span class="company-name">
 								{{ experienceItem.companyName }}
-								<ExternalArrowIcon class="company-arrow" />
 							</span>
 						</h3>
 
@@ -47,7 +40,7 @@ defineProps<{
 							</li>
 						</ul>
 					</div>
-				</a>
+				</article>
 			</li>
 		</ol>
 	</section>
@@ -119,11 +112,6 @@ defineProps<{
 .company-name {
 	display: inline-flex;
 	align-items: center;
-	gap: 4px;
-}
-
-.experience-card:hover .company-arrow {
-	transform: translate(3px, -3px);
 }
 
 .experience-summary {

@@ -36,7 +36,11 @@ defineProps<{
 
 					<p class="project-summary">{{ projectItem.summary }}</p>
 
-					<ul class="technology-list" aria-label="Project stack">
+					<ul
+						v-if="projectItem.technologies.length > 0"
+						class="technology-list"
+						aria-label="Project stack"
+					>
 						<li
 							v-for="technologyName in projectItem.technologies"
 							:key="technologyName"
