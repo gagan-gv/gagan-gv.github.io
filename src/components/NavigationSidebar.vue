@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import BrandLogo from '@/components/BrandLogo.vue'
 import SocialIcon from '@/components/SocialIcon.vue'
 import type { NavigationItem, ProfileOverview, SectionIdentifier } from '@/types/portfolio'
 
@@ -16,6 +17,14 @@ const emit = defineEmits<{
 <template>
 	<header class="sidebar-container">
 		<div class="sidebar-top-content">
+			<a
+				href="#"
+				class="brand-mark-link"
+				aria-label="Back to top"
+				@click.prevent="emit('selectSection', 'about')"
+			>
+				<BrandLogo :pixel-size="40" />
+			</a>
 			<h1 class="profile-name">
 				<a href="#about" @click.prevent="emit('selectSection', 'about')">
 					{{ profileOverview.fullName }}
@@ -70,6 +79,17 @@ const emit = defineEmits<{
 	flex-direction: column;
 	justify-content: space-between;
 	gap: 32px;
+}
+
+.brand-mark-link {
+	display: inline-flex;
+	margin-bottom: 18px;
+	border-radius: 10px;
+	transition: transform var(--transition-standard);
+}
+
+.brand-mark-link:hover {
+	transform: translateY(-2px);
 }
 
 .profile-name {
