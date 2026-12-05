@@ -17,8 +17,9 @@ export const profileOverview: ProfileOverview = {
 	introduction:
 		'I build backend software in Java and Spring Boot and shape clean web interfaces with Vue.js.',
 	aboutParagraphs: [
-		'I am a software engineer currently working as an SDE 2 at Amazon. Most of my time goes into writing reliable backend services in Java and Spring Boot, along with Python tools that take friction out of everyday engineering work.',
-		'Earlier, I worked as an engineer at Swiggy and completed an internship at Amazon after finishing my degree at Vellore Institute of Technology. Outside of server code, I enjoy building calm, responsive web interfaces with Vue.js.',
+		'I am a software engineer working as an SDE 2 at Amazon, where most of my focus is on pricing systems and the infrastructure behind them. I enjoy digging into reliability problems, tracking down subtle concurrency bugs, and keeping cloud setups lean.',
+		'After studying Computer Science and Engineering at Vellore Institute of Technology and interning at Amazon on model deployment tools and iOS features, I worked at Swiggy on the Genie delivery and partner experience. Returning to Amazon led me across pricing audit systems, review workbenches, and large service migrations.',
+		'Outside of work, I like exploring different corners of software through open-source projects, from Linux desktop tools in Rust and GTK4 like OpenNotch to backend and web apps like .conf and Mail Flock.',
 	],
 	socialLinks: [
 		{
