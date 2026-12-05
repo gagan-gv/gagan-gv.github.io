@@ -3,30 +3,23 @@ import type {
 	NavigationItem,
 	ProfileOverview,
 	ProjectEntry,
-	SkillGroup,
 } from '@/types/portfolio'
 
 export const navigationItems: NavigationItem[] = [
 	{ sectionIdentifier: 'about', label: 'About' },
 	{ sectionIdentifier: 'experience', label: 'Experience' },
 	{ sectionIdentifier: 'projects', label: 'Projects' },
-	{ sectionIdentifier: 'skills', label: 'Skills' },
 ]
 
 export const profileOverview: ProfileOverview = {
 	fullName: 'Gagan Chordia',
 	headline: 'SDE 2 at Amazon',
 	introduction:
-		'I build backend software in Java and Spring Boot, automate workflows in Python, and shape clean web interfaces with Vue.js.',
+		'I build backend software in Java and Spring Boot and shape clean web interfaces with Vue.js.',
 	aboutParagraphs: [
 		'I am a software engineer currently working as an SDE 2 at Amazon. Most of my time goes into writing reliable backend services in Java and Spring Boot, along with Python tools that take friction out of everyday engineering work.',
 		'Earlier, I worked as an engineer at Swiggy and completed an internship at Amazon after finishing my degree at Vellore Institute of Technology. Outside of server code, I enjoy building calm, responsive web interfaces with Vue.js.',
 	],
-	education: {
-		institutionName: 'Vellore Institute of Technology',
-		degreeTitle: 'Bachelor of Technology',
-		timeframe: 'Alumnus',
-	},
 	socialLinks: [
 		{
 			platformName: 'GitHub',
@@ -40,73 +33,73 @@ export const profileOverview: ProfileOverview = {
 			iconName: 'linkedin',
 			opensInNewTab: true,
 		},
+		{
+			platformName: 'Email',
+			destinationAddress: 'mailto:gaganchordia@proton.me',
+			iconName: 'mail',
+			opensInNewTab: true,
+		},
 	],
 }
 
 export const experienceEntries: ExperienceEntry[] = [
 	{
-		timeframe: 'Current',
+		timeframe: 'July 2026 - Present',
 		roleTitle: 'Software Development Engineer 2',
 		companyName: 'Amazon',
-		companyAddress: 'https://www.amazon.com',
 		summary:
-			'Designing and maintaining backend services in Java and Spring Boot, improving day-to-day system reliability, and collaborating closely across teams to ship dependable software.',
-		technologies: ['Java', 'Spring Boot', 'Python'],
+			'Moved services from the AWS Ireland region to Spain, helping cut hosting costs by 48%. Also lowered error rates in pricing systems by fixing processing failures and tracking down thread safety bugs in rule engines that were sending out wrong price updates.',
+		technologies: ['Java', 'Python', 'AWS'],
 	},
 	{
-		timeframe: 'Previously',
-		roleTitle: 'Software Development Engineer',
+		timeframe: 'Nov 2024 - Jun 2026',
+		roleTitle: 'Software Development Engineer 1',
+		companyName: 'Amazon',
+		summary:
+			'Built pricing audit systems with both automated workflows and manual review flows for retail prices, third-party seller prices, and seller escalations. Contributed to both the review lifecycle and the audit workbench.',
+		technologies: ['Java', 'React.js', 'AWS'],
+	},
+	{
+		timeframe: 'Jan - Oct 2024',
+		roleTitle: 'Associate Software Development Engineer',
 		companyName: 'Swiggy',
-		companyAddress: 'https://www.swiggy.com',
 		summary:
-			'Built and supported production services and web features, working closely with product and engineering teammates to keep releases steady and straightforward.',
-		technologies: ['Java', 'Spring Boot', 'Vue.js'],
+			'Worked on the delivery experience for the Genie app, testing new user flows and making customer support smoother to use. Also helped connect Genie with partners like Rapido and Pincode.',
+		technologies: ['Java', 'Spring Boot', 'Go', 'gRPC'],
 	},
 	{
-		timeframe: 'Internship',
+		timeframe: 'Jan - Jun 2023',
 		roleTitle: 'Software Development Engineer Intern',
 		companyName: 'Amazon',
-		companyAddress: 'https://www.amazon.com',
 		summary:
-			'Contributed production code and automated tests during my internship, gaining hands-on experience with code reviews, operational ownership, and team workflows.',
-		technologies: ['Java', 'Python'],
+			'Built a reusable CDK setup that automated how internal teams deploy AI models, so teams did not have to wire up releases from scratch. Also worked on bringing Alexa skills into the Amazon iOS app for users worldwide.',
+		technologies: ['Typescript', 'AWS CDK', 'Objective-C'],
 	},
 ]
 
 export const projectEntries: ProjectEntry[] = [
 	{
-		title: 'Personal Portfolio',
+		title: 'OpenNotch',
 		statusLabel: 'Live',
 		summary:
-			'This website, built from scratch with Vue 3 and TypeScript in a charcoal, earth brown, and burnt amber palette with clean component structure.',
-		repositoryAddress: 'https://github.com/gagan-gv/gagan-gv.github.io',
-		technologies: ['Vue.js', 'TypeScript'],
+			'A native Linux desktop notch overlay built with Rust and GTK4. It rests at the top of the screen as a compact pill and expands on hover into a shelf with media controls, clipboard history, a file drop tray, notes, and a focus timer.',
+		repositoryAddress: 'https://gagan-gv.github.io/opennotch',
+		technologies: ['Rust', 'GTK4', 'Linux'],
 	},
 	{
-		title: 'Service Health Notebook',
-		statusLabel: 'In Progress',
+		title: 'Mail Flock',
+		statusLabel: 'Open Source',
 		summary:
-			'A lightweight workspace pairing a Spring Boot service with a Vue.js interface to keep service checks, response timelines, and plain-English incident notes in one place.',
-		repositoryAddress: 'https://github.com/gagan-gv',
+			'A cold mailing web app built with Spring Boot and Vue 3. Includes email verification, reusable message templates, subscriber lists, and bulk mail sending without paid third-party tools.',
+		repositoryAddress: 'https://github.com/gagan-gv/mail-flock',
 		technologies: ['Java', 'Spring Boot', 'Vue.js'],
 	},
 	{
-		title: 'Daily Workflow Runner',
-		statusLabel: 'In Progress',
+		title: '.conf',
+		statusLabel: 'Open Source',
 		summary:
-			'A small Python command-line utility for turning repetitive local repository checks, log filtering, and environment setup into readable one-line commands.',
-		repositoryAddress: 'https://github.com/gagan-gv',
-		technologies: ['Python'],
-	},
-]
-
-export const skillGroups: SkillGroup[] = [
-	{
-		groupTitle: 'Core Stack',
-		items: ['Java', 'Spring Boot', 'Vue.js', 'Python'],
-	},
-	{
-		groupTitle: 'Supporting Tools',
-		items: ['TypeScript', 'Automated Testing', 'SQL', 'Git'],
+			'An open-source configuration store that keeps app settings outside the codebase, built as an alternative to tools like HashiCorp Consul and etcd. Teams can change settings while apps are running without needing a new deploy.',
+		repositoryAddress: 'https://github.com/gagan-gv/dot-conf',
+		technologies: ['Go', 'gRPC'],
 	},
 ]

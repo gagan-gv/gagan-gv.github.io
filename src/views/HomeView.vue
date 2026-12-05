@@ -4,7 +4,6 @@ import ExperienceSection from '@/components/ExperienceSection.vue'
 import NavigationSidebar from '@/components/NavigationSidebar.vue'
 import ProjectsSection from '@/components/ProjectsSection.vue'
 import SiteFooter from '@/components/SiteFooter.vue'
-import SkillsSection from '@/components/SkillsSection.vue'
 import { useActiveSection } from '@/composables/useActiveSection'
 import { usePointerGlow } from '@/composables/usePointerGlow'
 import {
@@ -12,7 +11,6 @@ import {
 	navigationItems,
 	profileOverview,
 	projectEntries,
-	skillGroups,
 } from '@/data/portfolioContent'
 
 const sectionIdentifiers = navigationItems.map((navigationItem) => navigationItem.sectionIdentifier)
@@ -36,13 +34,9 @@ const { spotlightStyle } = usePointerGlow()
 			/>
 
 			<main id="main-content" class="content-column">
-				<AboutSection
-					:paragraphs="profileOverview.aboutParagraphs"
-					:education="profileOverview.education"
-				/>
+				<AboutSection :paragraphs="profileOverview.aboutParagraphs" />
 				<ExperienceSection :experience-entries="experienceEntries" />
 				<ProjectsSection :project-entries="projectEntries" />
-				<SkillsSection :skill-groups="skillGroups" />
 				<SiteFooter />
 			</main>
 		</div>
