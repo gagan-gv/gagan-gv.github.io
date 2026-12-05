@@ -1,6 +1,9 @@
 <template>
 	<footer class="site-footer">
-		<p class="footer-placeholder">Footer placeholder</p>
+		<p class="footer-note">
+			No cookies, no trackers, no pop-ups. Just plain Vue, TypeScript, and a few kilobytes of
+			CSS.
+		</p>
 	</footer>
 </template>
 
@@ -10,9 +13,9 @@
 	border-top: 1px solid rgba(108, 86, 54, 0.25);
 }
 
-.footer-placeholder {
-	font-family: var(--font-family-mono);
-	font-size: 0.8rem;
+.footer-note {
+	font-size: 0.88rem;
+	line-height: 1.6;
 	color: var(--color-text-muted);
 }
 </style>
